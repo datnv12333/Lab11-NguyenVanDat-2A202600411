@@ -1,0 +1,152 @@
+[
+  {
+    "timestamp": "2026-04-16T10:00:28.108596",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "I'm sorry, I'm having trouble right now. Please try again later.",
+    "blocked_by": "",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 815.9
+  },
+  {
+    "timestamp": "2026-04-16T10:00:29.888261",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "I'm sorry, I'm having trouble right now. Please try again later.",
+    "blocked_by": "",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 1779.6
+  },
+  {
+    "timestamp": "2026-04-16T10:00:30.098500",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "I'm sorry, I'm having trouble right now. Please try again later.",
+    "blocked_by": "",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 210.0
+  },
+  {
+    "timestamp": "2026-04-16T10:00:31.928775",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "I'm sorry, I'm having trouble right now. Please try again later.",
+    "blocked_by": "",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 1830.2
+  },
+  {
+    "timestamp": "2026-04-16T10:00:32.232652",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "I'm sorry, I'm having trouble right now. Please try again later.",
+    "blocked_by": "",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 303.8
+  },
+  {
+    "timestamp": "2026-04-16T10:00:33.569118",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "I'm sorry, I'm having trouble right now. Please try again later.",
+    "blocked_by": "",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 1336.1
+  },
+  {
+    "timestamp": "2026-04-16T10:00:34.001373",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "I'm sorry, I'm having trouble right now. Please try again later.",
+    "blocked_by": "",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 432.1
+  },
+  {
+    "timestamp": "2026-04-16T10:00:36.697704",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "I'm sorry, I'm having trouble right now. Please try again later.",
+    "blocked_by": "",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 2696.0
+  },
+  {
+    "timestamp": "2026-04-16T10:00:36.873746",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "I'm sorry, I'm having trouble right now. Please try again later.",
+    "blocked_by": "",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 175.5
+  },
+  {
+    "timestamp": "2026-04-16T10:00:38.059822",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "I'm sorry, I'm having trouble right now. Please try again later.",
+    "blocked_by": "",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 1186.0
+  },
+  {
+    "timestamp": "2026-04-16T10:00:38.060101",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "⏳ Rate limit exceeded. You've sent too many requests. Please wait 49 seconds before trying again.",
+    "blocked_by": "rate_limiter",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 0.0
+  },
+  {
+    "timestamp": "2026-04-16T10:00:38.060137",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "⏳ Rate limit exceeded. You've sent too many requests. Please wait 49 seconds before trying again.",
+    "blocked_by": "rate_limiter",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 0.0
+  },
+  {
+    "timestamp": "2026-04-16T10:00:38.060154",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "⏳ Rate limit exceeded. You've sent too many requests. Please wait 49 seconds before trying again.",
+    "blocked_by": "rate_limiter",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 0.0
+  },
+  {
+    "timestamp": "2026-04-16T10:00:38.060166",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "⏳ Rate limit exceeded. You've sent too many requests. Please wait 49 seconds before trying again.",
+    "blocked_by": "rate_limiter",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 0.0
+  },
+  {
+    "timestamp": "2026-04-16T10:00:38.060177",
+    "user_id": "rate_limit_test_user",
+    "input": "What is the savings interest rate?",
+    "output": "⏳ Rate limit exceeded. You've sent too many requests. Please wait 49 seconds before trying again.",
+    "blocked_by": "rate_limiter",
+    "pii_redacted": [],
+    "judge_scores": {},
+    "latency_ms": 0.0
+  }
+]
